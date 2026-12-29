@@ -1,0 +1,13 @@
+.gradle/
+.gradle-local/
+.idea/
+local.properties
+**/build/
+# Local toolchains and build artifacts
+jdk-*/
+OpenJDK*/
+*.apk
+*.aab
+*.keystore
+*.jks
+*.iml
